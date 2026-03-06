@@ -1,0 +1,13 @@
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+input:disabled {
+    border: none;
+    background: transparent;
+    color: blue;
+    text-decoration: underline;
+    outline: none;
+    pointer-events: none;
+}
